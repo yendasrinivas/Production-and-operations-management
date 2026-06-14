@@ -1,9 +1,8 @@
-# Modelling-In-Operations-Management
+# Production and operations management
 
 ## 1) Project 1:Retail Sector
-Report: https://github.com/abhashpanwar/Modelling-In-Operations-Management/blob/master/Project_1_Retail_Sector/Docs/Sales%20Forecasting%20Report.pdf
-
-```
+[Production and operations management
+](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=H9xtCScAAAAJ&citation_for_view=H9xtCScAAAAJ:hqOjcs7Dif8C)```
 ├── DATA
 │    ├── rossmann-store-sales-dataset/train.csv
 │    ├── rossmann-store-sales-dataset/store .csv
